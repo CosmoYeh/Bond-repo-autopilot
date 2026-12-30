@@ -1,0 +1,8 @@
+config.json
+config.local.json
+data/
+release-artifacts/
+*.log
+*.jsonl
+*.lnk
+*.bak

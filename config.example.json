@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "timeZoneId": "China Standard Time",
+  "launchSteps": [
+    {
+      "name": "交易软件",
+      "shortcutPath": "%USERPROFILE%\\Desktop\\交易软件.lnk",
+      "fallbackExecutablePath": "C:\\Path\\To\\YourTradingApp\\xiadan.exe",
+      "waitAfterSeconds": 0,
+      "closeOnFinish": true
+    }
+  ],
+  "precheckTime": "14:59",
+  "openTime": "15:01",
+  "closeTime": "15:05",
+  "wakeLeadSeconds": 60,
+  "maxOpenDelaySeconds": 90,
+  "forceCloseAfterSeconds": 5,
+  "enableHibernation": true,
+  "enableWakeTimersOnBattery": true,
+  "preventAutomaticIdleLock": false,
+  "lidCloseAction": "Hibernate",
+  "powerButtonAction": "Hibernate",
+  "configureIdleTimeouts": true,
+  "autoSleepAfterSeconds": 1800,
+  "autoHibernateAfterSeconds": 3600,
+  "scheduleHorizonYears": 10,
+  "maintenanceTime": "12:00",
+  "taskFolder": "RepoAuto-BondRepo"
+}
